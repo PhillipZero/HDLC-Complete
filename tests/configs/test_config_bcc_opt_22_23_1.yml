@@ -1,0 +1,10 @@
+class_of_procedures:
+  - designation: "BCC"
+    station_role: "peer"
+    data_communication: "TWS"
+optional_functions:
+  - ["22", "23"]
+  - ["22", "23", "16"]
+address: 1
+supported_frame_format_types: [0]
+support_frame_format_only: True

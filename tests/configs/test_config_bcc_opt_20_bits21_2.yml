@@ -1,0 +1,9 @@
+class_of_procedures:
+  - designation: "BCC"
+    station_role: "peer"
+    data_communication: "TWS"
+optional_functions:
+  - ["20"]
+  - ["20", "16"]
+address: 2
+number_of_protected_bits: 21

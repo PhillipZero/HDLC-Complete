@@ -1,0 +1,5 @@
+class_of_procedures:
+  - designation: "UCC"
+    station_role: "control"
+    data_communication: "TWS"
+address: 2

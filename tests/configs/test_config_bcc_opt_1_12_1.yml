@@ -1,0 +1,12 @@
+class_of_procedures:
+  - designation: "BCC"
+    station_role: "peer"
+    data_communication: "TWS"
+  - designation: "BAC"
+    station_role: "combined"
+    data_communication: "TWS"
+optional_functions:
+  - ["1", "12"]
+  - ["1", "12", "16"]
+unique_identifier: 123
+address: 1

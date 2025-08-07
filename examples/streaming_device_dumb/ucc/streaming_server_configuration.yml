@@ -1,0 +1,5 @@
+class_of_procedures:
+  - designation: "UCC"
+    station_role: "tributary"
+    data_communication: "TWS"
+address: 1

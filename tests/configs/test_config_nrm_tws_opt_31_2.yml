@@ -1,0 +1,7 @@
+class_of_procedures:
+  - designation: "UNC"
+    station_role: "secondary"
+    data_communication: "TWS"
+optional_functions:
+  - ["3.1"]
+address: 2

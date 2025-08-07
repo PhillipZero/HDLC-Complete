@@ -1,0 +1,7 @@
+class_of_procedures:
+  - designation: "UAC"
+    station_role: "primary"
+    data_communication: "TWS"
+address: 1
+optional_functions:
+  - ["2"]

@@ -1,0 +1,7 @@
+baud_rate: 115200
+byte_size: 8
+parity: N
+stop_bits: 1
+serial_ports:
+  - name: "/dev/tty.usbserial-FT9H7E5S"
+  - name: "/dev/tty.usbserial-FTC1H4YJ"

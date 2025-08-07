@@ -1,0 +1,25 @@
+class_of_procedures:
+  - designation: "BCC"
+    station_role: "peer"
+    data_communication: "TWS"
+  - designation: "BAC"
+    station_role: "combined"
+    data_communication: "TWS"
+optional_functions:
+  - ["1", "12", "16"]
+  - ["1", "12"]
+unique_identifier: 0
+address: 1
+group_addresses: []
+maximum_information_field_length_bits_rx: 0
+maximum_information_field_length_bits_tx: 0
+window_size_frames_rx: 4
+window_size_frames_tx: 4
+ack_timer_ms: 2000
+retransmission_attempts: 0
+reply_delay_ms: 0
+port_number: 0
+number_of_protected_bits: 0
+address_field_count: 1
+supported_frame_format_types: []
+intra_frame_timeout_ms: 1000

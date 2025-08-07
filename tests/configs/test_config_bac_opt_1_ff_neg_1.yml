@@ -1,0 +1,10 @@
+class_of_procedures:
+  - designation: "BAC"
+    station_role: "combined"
+    data_communication: "TWS"
+optional_functions:
+  - ["1", "12", "22", "23", "26"]
+unique_identifier: 123
+address: 1
+supported_frame_format_types: [2]
+support_frame_format_only: False

@@ -1,0 +1,5 @@
+class_of_procedures:
+  - designation: "UAC"
+    station_role: "secondary"
+    data_communication: "TWA"
+address: 2

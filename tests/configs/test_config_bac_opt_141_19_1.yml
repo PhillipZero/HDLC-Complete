@@ -1,0 +1,8 @@
+class_of_procedures:
+  - designation: "BAC"
+    station_role: "combined"
+    data_communication: "TWS"
+optional_functions:
+  - ["14.1", "19"]
+unique_identifier: 123
+address: 1

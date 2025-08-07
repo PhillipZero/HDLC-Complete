@@ -1,0 +1,12 @@
+class_of_procedures:
+  - designation: "BCC"
+    station_role: "peer"
+    data_communication: "TWS"
+optional_functions:
+  - ["22", "23", "26"]
+  - ["22", "23", "26", "16"]
+address: 2
+supported_frame_format_types: [2]
+support_frame_format_only: True
+maximum_information_field_length_bits_rx: 24000
+maximum_information_field_length_bits_tx: 24000
